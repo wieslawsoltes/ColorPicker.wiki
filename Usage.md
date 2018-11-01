@@ -2,8 +2,6 @@
 
 * Add exported Xaml file (e.g. `MyTheme.xaml`) to your `Avalonia` application project.
 
-* Add `DefaultThemeAddons.xaml` file to your project (copy from `ThemeEditor\Themes` folder).
-
 * Update `Styles` collection in `App.xaml` (replace `YourApp` with your project name).
 
 ```XAML
@@ -11,7 +9,6 @@
     <Application.Styles>
         <StyleInclude Source="resm:Avalonia.Themes.Default.DefaultTheme.xaml?assembly=Avalonia.Themes.Default"/>
         <!--<StyleInclude Source="resm:Avalonia.Themes.Default.Accents.BaseLight.xaml?assembly=Avalonia.Themes.Default"/>-->
-        <StyleInclude Source="resm:YourApp.DefaultThemeAddons.xaml?assembly=YourApp"/>
         <StyleInclude Source="resm:YourApp.MyTheme.xaml?assembly=YourApp"/>
     </Application.Styles>
 </Application>
