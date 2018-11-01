@@ -2,7 +2,7 @@
 
 * Add exported Xaml file (e.g. `MyTheme.xaml`) to your `Avalonia` application project.
 
-* Add `DefaultThemeAddons.xaml` file to your project (copy from `ThemeEditor` project folder).
+* Add `DefaultThemeAddons.xaml` file to your project (copy from `ThemeEditor\Themes` folder).
 
 * Update `Styles` collection in `App.xaml` (replace `YourApp` with your project name).
 
