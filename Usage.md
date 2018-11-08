@@ -1,3 +1,5 @@
+**TODO: Include changes from PR https://github.com/AvaloniaUI/Avalonia/pull/2078 after next Avalonia release.**
+
 * Export theme as Xaml file (e.g. `MyTheme.xaml`).
 
 * Add exported Xaml file (e.g. `MyTheme.xaml`) to your `Avalonia` application project.
