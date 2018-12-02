@@ -1,8 +1,8 @@
 Avalonia Theme Editor is delivered as a NuGet package.
 
-You can find the packages here [NuGet](https://www.nuget.org/packages/ThemeEditor.ViewModels/) and install the package like this:
+You can find the packages here [NuGet](https://www.nuget.org/packages/ThemeEditor.Controls.ColorPicker/) and install the package like this:
 
-`Install-Package ThemeEditor.ViewModels`
+`Install-Package ThemeEditor.Controls.ColorPicker`
 
 or by using nightly build feed:
 * Add `https://www.myget.org/F/themeeditor-nightly/api/v2` to your package sources
@@ -10,11 +10,11 @@ or by using nightly build feed:
 
 and install the package like this:
 
-`Install-Package ThemeEditor.ViewModels -Pre`
+`Install-Package ThemeEditor.Controls.ColorPicker -Pre`
 
 ### NuGet Packages
 
-* [ThemeEditor.ViewModels](https://www.nuget.org/packages/ThemeEditor.ViewModels/)
+* [ThemeEditor.Controls.ColorPicker](https://www.nuget.org/packages/ThemeEditor.Controls.ColorPicker/)
 
 ### Package Sources
 
