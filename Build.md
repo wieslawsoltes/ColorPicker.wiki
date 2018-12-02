@@ -21,6 +21,12 @@ dotnet publish .\src\ThemeEditor\ThemeEditor.csproj -r win7-x64 -c Release -f ne
 
 # Nuke Build
 
+* https://nuke.build/getting-started.html
+
+```
+dotnet tool install -g Nuke.GlobalTool
+```
+
 ### PowerShell
 
 ```
