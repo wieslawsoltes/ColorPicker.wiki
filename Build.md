@@ -33,7 +33,7 @@ dotnet tool install -g Nuke.GlobalTool
 .\build.ps1 --target Compile --configuration "Release" --version-suffix "build1234"
 .\build.ps1 --target Test --configuration "Release" --version-suffix "build1234"
 .\build.ps1 --target Pack --configuration "Release" --version-suffix "build1234"
-.\build.ps1 --target Publish --configuration "Release" --version-suffix "build1234" --publish-runtime "win7-x64" --publish-framework "netcoreapp2.1"
+.\build.ps1 --target Publish --configuration "Release" --version-suffix "build1234" --publish-runtime "win7-x64" --publish-framework "netcoreapp2.1" --publish-project "ThemeEditor"
 ```
 
 ### Bash
@@ -42,7 +42,7 @@ dotnet tool install -g Nuke.GlobalTool
 ./build.sh --target Compile --configuration "Release" --version-suffix "build1234"
 ./build.sh --target Test --configuration "Release" --version-suffix "build1234"
 ./build.sh --target Pack --configuration "Release" --version-suffix "build1234"
-./build.sh --target Publish --configuration "Release" --version-suffix "build1234" --publish-runtime "win7-x64" --publish-framework "netcoreapp2.1"
+./build.sh --target Publish --configuration "Release" --version-suffix "build1234" --publish-runtime "win7-x64" --publish-framework "netcoreapp2.1" --publish-project "ThemeEditor"
 ```
 
 ### Azure DevOps [Windows]
@@ -76,25 +76,25 @@ dotnet tool install -g Nuke.GlobalTool
 ### Azure DevOps [Publish Windows]
 
 ```
-.\build.ps1 --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "win7-x64" --publish-framework "netcoreapp2.1"
+.\build.ps1 --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "win7-x64" --publish-framework "netcoreapp2.1" --publish-project "ThemeEditor"
 ```
 
 ### Azure DevOps [Publish Ubuntu]
 
 ```
-./build.sh --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "ubuntu.14.04-x64" --publish-framework "netcoreapp2.1"
+./build.sh --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "ubuntu.14.04-x64" --publish-framework "netcoreapp2.1" --publish-project "ThemeEditor"
 ```
 
 ### Azure DevOps [Publish Debian]
 
 ```
-./build.sh --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "debian.8-x64" --publish-framework "netcoreapp2.1"
+./build.sh --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "debian.8-x64" --publish-framework "netcoreapp2.1" --publish-project "ThemeEditor"
 ```
 
 ### Azure DevOps [Publish macOS]
 
 ```
-./build.sh --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "osx.10.12-x64" --publish-framework "netcoreapp2.1"
+./build.sh --target Publish --configuration $(BuildConfiguration) --version-suffix "build$(Build.BuildId)" --publish-runtime "osx.10.12-x64" --publish-framework "netcoreapp2.1" --publish-project "ThemeEditor"
 ```
 
 # VersionSuffix
